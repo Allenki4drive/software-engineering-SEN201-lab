@@ -1,0 +1,12 @@
+Name: Okoye Tochukwu Allen
+Matric Number: VUG/SEN/24/12486
+
+What is Software Engineering
+
+Software engineering is the systematic process of designing, developing, testing, and maintaining software applications. It applies engineering principles to software development to ensure that programs are reliable, efficient, and meet user needs.
+
+Unlike simple programming, software engineering focuses on planning, structure, and teamwork. It involves analyzing user requirements, creating design models, writing code, testing for errors, and maintaining the software after deployment.
+
+The main goal of software engineering is to produce high-quality software that is cost-effective, easy to maintain, and performs efficiently on different systems. It also promotes the use of standard practices, tools, and methodologies such as Agile, DevOps, and version control to improve collaboration and productivity.
+
+In summary, software engineering is the discipline that turns ideas into working software through careful planning, teamwork, and the use of proven engineering principles.
